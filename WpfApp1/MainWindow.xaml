@@ -7,7 +7,16 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <ListBox x:Name="CarList" Width="300" Height="400" Margin="470,17,30,17" Background="LightGray"/>
+        <StackPanel Width="350" Margin="30" HorizontalAlignment="Left" VerticalAlignment="Top">
+            <TextBlock Text="Značka" Margin="0,0,0,5"/>
+            <TextBox x:Name="BrandTextBox" Margin="0,0,0,15"/>
+            <TextBlock Text="Model" Margin="0,0,0,5"/>
+            <TextBox x:Name="CarModelTextBox" Margin="0,0,0,15"/>
+            <Button Content="Uložit auto" Click="AddCarButton_Click" Padding="10,5"/>
+            <Button Content="Uložit změny" Click="EditCarButton_Click" Padding="10,5" Margin="0,10,0,0"/>
+            <Button Content="Smazat auto" Click="DeleteCarButton_Click" Padding="10,5" Margin="0,10,0,0"/>
+        </StackPanel>
+        <ListBox x:Name="CarList" Width="300" Height="400" Margin="470,17,30,17" Background="LightGray" SelectionChanged="CarList_SelectionChanged"/>
 
     </Grid>
 </Window>
